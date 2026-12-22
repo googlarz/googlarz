@@ -29,12 +29,12 @@ I'm a product guy in Berlin, and I build exactly that: **local-first tools that 
 ## Recently shipped
 
 <!-- RECENT:START -->
-- [3d-anything v0.3.36](https://github.com/googlarz/3d-anything/releases/tag/v0.3.36) — 3D Anything · Head-tracked perspective for the web, React, React Three Fiber and macOS · 2026-12-21
-- [proton-mail-bridge-client v2.23.1](https://github.com/googlarz/proton-mail-bridge-client/releases/tag/v2.23.1) — Local-first Proton Mail MCP server and CLI via Proton Bridge. Search, draft, send and organize ma... · 2026-12-19
+- [proton-mail-bridge-client v2.25.0](https://github.com/googlarz/proton-mail-bridge-client/releases/tag/v2.25.0) — Local-first Proton Mail MCP server and CLI via Proton Bridge. Search, draft, send and organize ma... · 2026-12-22
+- [proton-drive-mcp v1.14.2](https://github.com/googlarz/proton-drive-mcp/releases/tag/v1.14.2) — MCP server and CLI that gives Claude full access to Proton Drive — upload, download, share, and m... · 2026-12-22
+- [suunto-mcp v1.4.1](https://github.com/googlarz/suunto-mcp/releases/tag/v1.4.1) — MCP server that connects your Suunto watch data to Claude and other AI assistants · 2026-12-22
+- [3d-anything v0.3.43](https://github.com/googlarz/3d-anything/releases/tag/v0.3.43) — 3D Anything · Head-tracked perspective for the web, React, React Three Fiber and macOS · 2026-12-21
 - [signal-mcp v1.44.5](https://github.com/googlarz/signal-mcp/releases/tag/v1.44.5) — Signal for AI assistants: an MCP server + CLI with searchable local message history, groups, poll... · 2026-12-18
-- [proton-drive-mcp v1.14.1](https://github.com/googlarz/proton-drive-mcp/releases/tag/v1.14.1) — MCP server and CLI that gives Claude full access to Proton Drive — upload, download, share, and m... · 2026-12-15
 - [finance-assistant v4.4.1](https://github.com/googlarz/finance-assistant/releases/tag/v4.4.1) — Personal finance copilot — real math, not AI guesses. 6 locales · 36 bank formats · Monte Carlo F... · 2026-12-02
-- [suunto-mcp v1.4.0](https://github.com/googlarz/suunto-mcp/releases/tag/v1.4.0) — MCP server that connects your Suunto watch data to Claude and other AI assistants · 2026-11-30
 <!-- RECENT:END -->
 
 ## More
